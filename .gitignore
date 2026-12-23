@@ -1,0 +1,21 @@
+# Build outputs
+build/
+*.bin
+*.elf
+*.map
+*.hex
+
+# Local logs and captures
+*.log
+*.pcap
+*.btsnoop
+*.db
+btlogs/
+tools/tmp/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
